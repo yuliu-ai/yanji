@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self' blob: 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; frame-src 'self' blob: data: about:; object-src 'none'; worker-src 'none'">
+<meta name="theme-color" content="#eef4fc">
+<title>研记 · 私人工作台</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="gate.css">
+<script src="gate.js" defer></script>
+</head>
+<body>
+<div id="gate">
+<section class="panel">
+<div class="scene">
+<div class="brand"><img src="mark.svg" alt="" width="38" height="38">研记</div>
+<svg viewBox="0 0 420 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2=".14" y2="1"><stop stop-color="#a3c7f4"/><stop offset=".33" stop-color="#daebff"/><stop offset=".56" stop-color="#fff3db"/><stop offset="1" stop-color="#c5daff"/></linearGradient>
+<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8db1dc"/><stop offset="1" stop-color="#daeaff"/></linearGradient>
+<linearGradient id="rock" x1="0" y1="0" x2=".45" y2="1"><stop stop-color="#5e90d1"/><stop offset="1" stop-color="#afcff1"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#386ab2"/><stop offset="1" stop-color="#83ade8"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#112f62"/><stop offset="1" stop-color="#2461ac"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#fff5da"/><stop offset="1" stop-color="#fff5da" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="420" height="560" fill="url(#sky)"/>
+<circle cx="273" cy="207" r="149" fill="url(#light)"/><circle cx="273" cy="207" r="42" fill="#fffcf1"/>
+<g fill="none" stroke="#4b6891" stroke-width="1.5" stroke-linecap="round"><path d="M100 192q7-1 12 4 4-7 13-8M146 178q5 0 9 3 4-6 9-6M146 206q4-1 7 2 3-4 7-5"/></g>
+<path d="M0 231 32 244 71 231 128 252 171 241 201 256 227 249 277 267 346 225 364 233 409 220 435 262V413H0Z" fill="#c2d6e6"/>
+<path d="m0 300 46-31 21 7 54-16 45 18 44-7 23 9 21-8 42 9 57-26 59 3 35-12V431H0Z" fill="url(#mist)"/>
+<path d="M-10 242 49 263 79 278 112 273 139 287 166 295 230 317 276 336 0 388Z" fill="url(#rock)"/>
+<path d="M420 245 388 266 360 274 297 322 241 335 176 368 420 423Z" fill="url(#rock)"/>
+<path d="M-10 310 50 334 85 341 141 353 193 364 247 350 320 391 0 442Z" fill="#94bada"/>
+<path d="M0 387 102 374 147 377Q255 355 420 389V560H0Z" fill="#d2e5f9"/>
+<path d="m420 299-37 16-50 33-35 7-25 13-87 18 52 12 184 48Z" fill="url(#blue)"/>
+<path d="M0 332 43 351 90 365 129 395 206 408 259 431 105 450 0 460Z" fill="#537fc1"/>
+<path d="M420 357 350 395 290 409 257 432 212 445 132 471 420 509Z" fill="#285d9f"/>
+<path d="M-1 412 50 421 111 455 134 463 176 468 207 484 269 492 315 514 420 513V560H0Z" fill="url(#dark)"/>
+<path d="M420 431 369 455 332 487 271 502 213 535 123 560H420Z" fill="#17437f"/>
+<path d="M0 489 73 503 149 537 210 560H0Z" fill="#112f61"/>
+</svg>
+</div>
+<div class="entry">
+<form id="unlock" method="post" autocomplete="on">
+<div class="eyebrow"><svg viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="3"/><path d="M8 10V7a4 4 0 018 0v3M12 14v3"/></svg>私人工作台</div>
+<h1>解锁研记</h1>
+<p>输入访问密码，继续学习。</p>
+<input class="account" aria-hidden="true" tabindex="-1" autocomplete="username" value="研记">
+<label for="password">访问密码</label>
+<div class="field"><input id="password" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false" placeholder="输入或粘贴密码" required><button type="button" id="reveal" aria-label="显示密码" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 12q10-15 20 0-10 15-20 0Z"/><circle cx="12" cy="12" r="3.2"/><path class="slash" d="M4 3l16 18"/></svg></button></div>
+<div id="feedback" role="alert"></div>
+<button type="submit" id="submit">解锁工作台</button>
+<div class="hint">密码在此设备上用于解密。刷新或关闭网页后需重新输入。</div>
+<noscript>请启用 JavaScript，在浏览器中解密工作台。</noscript>
+</form>
+</div>
+</section>
+</div>
+<div id="work" hidden>
+<div class="strip">
+<button id="home" aria-label="回到研记工作台"><img src="mark.svg" alt="" width="26" height="26">研记<span>工作台</span></button>
+<div class="right"><span id="status" role="status"></span>
+<button id="lock"><svg viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="3"/><path d="M8 10V7a4 4 0 018 0v3M12 14v3"/></svg>锁定</button></div>
+</div>
+<main id="host"></main>
+</div>
+</body></html>
